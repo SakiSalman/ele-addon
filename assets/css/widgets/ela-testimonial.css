@@ -1,0 +1,58 @@
+        /* --- Container for the Testimonial Cards --- */
+        .ela-testimonial-container {
+            display: flex;
+            flex-wrap: wrap; /* Allows cards to wrap onto the next line */
+            justify-content: center; /* Center cards horizontally */
+            gap: 30px; /* Space between cards */
+        }
+
+        /* --- Individual Testimonial Card --- */
+        .ela-testimonial-container .testimonial-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            max-width: 350px;
+            text-align: left;
+            /* Flex properties for equal height cards in a row */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- The Quote Text --- */
+        .ela-testimonial-container .testimonial-card blockquote {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            font-style: italic;
+            color: #555;
+            margin: 0 0 20px 0; /* Remove default margin, add space at bottom */
+            flex-grow: 1; /* Makes the quote area expand to fill available space */
+        }
+
+        /* --- Author Information --- */
+        .ela-testimonial-container .testimonial-author {
+            display: flex;
+            align-items: center;
+            margin-top: auto; /* Pushes author info to the bottom of the card */
+        }
+
+        .ela-testimonial-container .testimonial-author img {
+            border-radius: 50%; /* Makes the image circular */
+            width: 60px;
+            height: 60px;
+            margin-right: 15px;
+            object-fit: cover; /* Prevents image distortion */
+            border: 2px solid #eee;
+        }
+
+        .ela-testimonial-container .author-info .author-name {
+            font-weight: bold;
+            color: #333;
+            margin: 0 0 5px 0; /* Name margin */
+        }
+
+        .ela-testimonial-container .author-info .author-title {
+            font-size: 0.9rem;
+            color: #777;
+            margin: 0; /* Title margin */
+        }

@@ -1,0 +1,153 @@
+/* Make swiper wrapper flex */
+.ela-swiper-slider .swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+/* Each slide must stretch */
+.ela-swiper-slider .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+
+.ela-swiper-slider .swiper {
+  padding-bottom: 4rem !important;
+}
+
+.ela-swiper-slider .swiper-button-next,
+.ela-swiper-slider .swiper-button-prev {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.ela-swiper-slider .swiper-button-next:hover,
+.ela-swiper-slider .swiper-button-prev:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.ela-swiper-slider .swiper-button-next::after,
+.ela-swiper-slider .swiper-button-prev::after {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.ela-swiper-slider .swiper-pagination-bullet {
+  background: white;
+  opacity: 0.5;
+  width: 12px;
+  height: 12px;
+}
+
+.ela-swiper-slider .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: white;
+  width: 32px;
+  border-radius: 6px;
+}
+
+/* Testimonial card styles */
+.ela-swiper-slider .testimonial-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ela-swiper-slider .testimonial-card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.ela-swiper-slider .quote-icon {
+  width: 3rem;
+  height: 3rem;
+  color: #2563eb;
+  margin-bottom: 1.5rem;
+  opacity: 0.2;
+}
+
+.ela-swiper-slider .rating {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.ela-swiper-slider .star {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: #facc15;
+  color: #facc15;
+}
+
+.ela-swiper-slider .testimonial-content {
+  color: #374151;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.ela-swiper-slider .testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.ela-swiper-slider .author-image {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ela-swiper-slider .author-info h4 {
+  font-weight: 600;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.ela-swiper-slider .author-info p {
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ela-swiper-slider .animate-fade-in {
+  animation: fade-in 0.8s ease-out;
+}
+
+.ela-swiper-slider .animate-fade-in-delay {
+  animation: fade-in 0.8s ease-out 0.2s both;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .ela-swiper-slider .section-title {
+    font-size: 3rem;
+  }
+}
